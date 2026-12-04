@@ -27,9 +27,9 @@ Choose **Move to…** or **Copy to…** and enter a destination relative to the 
 
 ## Open beside a note and show in the file manager
 
-Choose **Open to the right** on a file to open it next to the note on screen, in a split with the new file on the right. If a split is already showing, the file replaces the right pane. This option appears when tabs are on and a note is open.
+Choose **Open to the right** on a file to open it next to the note on screen, in a split with the new file on the right. If a split is already showing, the file replaces the right pane. This option appears when tabs are on and a note is open. If the tab on screen is a new, empty note, the file opens in that tab and no split is made.
 
-Choose **Show in Finder** on macOS, **Show in File Explorer** on Windows, or **Show in folder** on Linux to select the file or folder in your system's file manager.
+Choose **Show in Finder** on macOS, **Show in File Explorer** on Windows, or **Show in folder** on Linux to select the file or folder in your system's file manager. A new file that has not been saved yet has no **Show in Finder** item until it is saved.
 ## Delete
 
 **Move to trash** uses your system trash. Hibi asks before trashing a folder and checks any unsaved notes affected by the deletion. Choose Save, Discard, or Cancel when prompted.
