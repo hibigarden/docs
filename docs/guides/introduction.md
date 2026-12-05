@@ -7,7 +7,7 @@ The first time you open Hibi, a short introduction helps you set it up. It takes
 - **Welcome** explains what Hibi is.
 - **Make it yours** sets the appearance to match your computer, or to light or dark, and chooses a colorscheme. Changes apply right away.
 - **How you write** chooses the view new files open in and turns Markdown markers, spell check, the toolbar, and tabs on or off.
-- **Your files** opens a folder as a workspace or opens a single file. Hibi keeps your writing in plain Markdown files on your computer, and it doesn't need an account.
+- **Your files** opens a folder as a workspace or opens a single file. Hibi keeps your writing in plain Markdown files on your computer, and it doesn't need an account. By default, Hibi saves a note a moment after you stop typing, once it has been saved for the first time. You can turn this off with **Autosave** in **Settings → Editor**.
 - **Addons** turns on a few built-in addons. They all run on your computer.
 - **Essentials** lists the shortcuts for the command palette, opening documents, the sidebar, and settings. If you changed a shortcut, the introduction shows yours.
 
