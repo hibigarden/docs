@@ -8,7 +8,7 @@ Click a file to select and open it, or a folder to select and expand it. Hold `C
 
 With the keyboard, the arrow keys move between items without changing the selection. Press `Space` to add or remove the focused item, hold `Shift` with the arrow keys, `Home`, or `End` to extend the selection, and press `Cmd+A` or `Ctrl+A` to select every visible item. Press Enter to open a file or expand a folder.
 
-Opening the menu on a selected item applies its actions to the whole selection. Opening it on an item outside the selection selects only that item. Group menus offer **Open** when every item is a file and tabs are on, along with **Duplicate**, **Copy to…**, **Move to…**, **Copy relative paths**, and **Move to trash**. Actions for a single item, such as **Rename** and **New file**, appear only when one item is selected. If you select a folder and items inside it, file actions such as moving or trashing apply to the folder once, while **Copy relative paths** lists every selected item.
+Opening the menu on a selected item applies its actions to the whole selection. Opening it on an item outside the selection selects only that item. Group menus offer **Open** when every item is a file and tabs are on, along with **Duplicate**, **Copy to…**, **Move to…**, **Copy relative paths**, and **Move to trash**. Actions for a single item, such as **Rename**, **New file**, **Open to the right**, and **Show in Finder**, appear only when one item is selected. If you select a folder and items inside it, file actions such as moving or trashing apply to the folder once, while **Copy relative paths** lists every selected item.
 
 Group actions run one item at a time. If an item cannot be changed, for example because another item already uses its name in the destination, Hibi stops and reports how many items finished. Items already changed stay changed, and nothing is overwritten.
 
@@ -24,6 +24,12 @@ Choose **Move to…** or **Copy to…** and enter a destination relative to the 
 
 **Copy to…** and **Duplicate** use saved content from disk. Save your edits first to include them.
 
+
+## Open beside a note and show in the file manager
+
+Choose **Open to the right** on a file to open it next to the note on screen, in a split with the new file on the right. If a split is already showing, the file replaces the right pane. This option appears when tabs are on and a note is open. If the tab on screen is a new, empty note, the file opens in that tab and no split is made.
+
+Choose **Show in Finder** on macOS, **Show in File Explorer** on Windows, or **Show in folder** on Linux to select the file or folder in your system's file manager. A new file that has not been saved yet has no **Show in Finder** item until it is saved.
 ## Delete
 
 **Move to trash** uses your system trash. Hibi asks before trashing a folder and checks any unsaved notes affected by the deletion. Choose Save, Discard, or Cancel when prompted.
