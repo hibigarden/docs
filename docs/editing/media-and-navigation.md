@@ -6,13 +6,13 @@ Drop a supported file onto Hibi to open it, or drop a folder to open a workspace
 
 ## Attachments
 
-Use the image toolbar button to choose an image or video, or drop one into the editor. An untitled note asks you to save first; canceling leaves it unchanged.
+Use the image toolbar button to choose an image or video, drop one into the editor, or paste one. A pasted image that is not a file, such as a screenshot, is saved as `pasted-image` with its image type's extension. A copy that also carries formatted text, such as cells from a spreadsheet, pastes as text. An untitled note asks you to save first; canceling leaves it unchanged.
 
 Hibi copies attachments into an `assets` folder beside the note and keeps the originals. Move the note and its assets together to keep media working. In Markdown source, edit the description in `![description](assets/image.png)` to give screen readers useful text.
 
 ### Supported media
 
-Local images can be PNG, JPEG, GIF, WebP, AVIF, or SVG. Images have no file-size cap when you open or attach them. Videos can be MP4, MOV, WebM, or OGG/Theora, up to 512 MiB each, though playback depends on the codec.
+Local images can be PNG, JPEG, GIF, WebP, AVIF, or SVG. Images have no file-size cap when you open or attach them, except that a pasted image that is not a file can be up to 64 MiB. Videos can be MP4, MOV, WebM, or OGG/Theora, up to 512 MiB each, though playback depends on the codec.
 
 Images with an `https://` address download from their website, and Hibi keeps a copy so they show again without downloading, even offline. Notes in a workspace keep these copies in its `.hibi/cache` folder, which Git skips; other notes keep them in Hibi's app data folder. A copy can be any image type the website sends, with no per-image file-size cap. Each cache folder targets 512 MiB of copies, deleting the ones checked longest ago first. The newest copy stays even if that image alone exceeds the target. Once a copy is a day old, Hibi asks the website whether the image changed the next time it shows, and downloads it again only if it did. If the website takes more than a few seconds, the old copy shows, and a new one appears the next time the image loads. To download an image again right away, right-click it in Normal view or a preview and choose **Refresh image**. From the keyboard, put the caret in the image in Normal view, or press Tab until the image in a preview has focus, then press `Shift+F10`.
 
