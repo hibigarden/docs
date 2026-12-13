@@ -81,7 +81,7 @@ With the Text extras addon enabled, write `__text__` or `<u>text</u>` to underli
 
 ## Addons
 
-**Settings → Addon Manager** has two tabs. **Installed** lists built-in and installed addons and themes alphabetically; enable or disable them there. **Hibi garden** lists addons you can install. Enabling an addon makes its settings and formats available. **Reset all**, on the **Installed** tab, restores the default enabled addons without removing installed packages.
+**Settings → Addon Manager** has three tabs. **Installed** lists built-in and installed addons and themes alphabetically; enable or disable them there. **Hibi garden** lists addons you can install. **Obsidian community** lists [Obsidian plugins and themes](#obsidian-plugins-and-themes). Enabling an addon makes its settings and formats available. **Reset all**, on the **Installed** tab, restores the default enabled addons without removing installed packages.
 
 Enabling an addon can ask to enable its required addons too; disabling a provider leaves its consumers enabled but blocked, while documents stay editable under their existing syntax protections.
 
@@ -119,11 +119,17 @@ Only install addons you trust. Enabled addons can access your documents and work
 
 **Open addons folder** shows installed packages. A replacement that asks for the same access as the installed version keeps its enabled setting and restarts with the new files; your open documents stay as they are. If it asks for different access, such as new network origins, it stays disabled until you enable it. Removing a package moves it to the system trash.
 
+### Obsidian plugins and themes
+
+Open **Settings → Addon Manager → Obsidian community** and choose **Plugins** or **Themes**. Select a package to read its description and check compatibility. If prompted, turn on **Obsidian plugins** or **Obsidian themes**. Choose **Install** and review the source before confirming.
+
+Go to **Installed → Obsidian** to enable a plugin or preview and apply a theme. Installing a plugin leaves it disabled. A plugin you enable can read and change your notes. Some plugins need features Hibi does not support. Only grant full computer access to plugins you trust to run programs and access files outside your workspace.
+
 ### Signed addons
 
 **Signed by Hibi** means Hibi signed the package and its files have not changed since. An **Unsigned** package has no signature, so Hibi cannot confirm who made it. A package whose signature does not match its files cannot be installed.
 
-Hibi installs only signed addons by default. To install an unsigned addon, turn on **Allow unsigned addons** under **Settings → Addon Manager → Security**, confirm, and then install the addon again. Unsigned addons can run code with access to your documents, so only allow them from people you trust. Addons you already installed keep working when the setting is off, and unsigned ones show **Unsigned** in their row.
+Hibi installs only signed addons by default. To install an unsigned addon, turn on **Allow unsigned addons** under **Settings → Addon Security**, confirm, and then install the addon again. Unsigned addons can run code with access to your documents, so only allow them from people you trust. Addons you already installed keep working when the setting is off, and unsigned ones show **Unsigned** in their row.
 
 **Check for revoked addons** is on by default. Once a day, Hibi downloads a small signed list of addons that should no longer run; it sends no information about your addons. Hibi disables an installed addon that appears on the list, explains why in its row, and keeps it disabled while it stays on the list. Revoked versions cannot be installed. Turning the setting off stops the daily download, but addons already on the list stay disabled. If an addon is later removed from the list, it stays disabled until you enable it.
 
