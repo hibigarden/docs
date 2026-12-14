@@ -40,6 +40,8 @@ With the LaTeX addon enabled, use `$x$` for inline math. As in Obsidian, the exp
 
 As in Obsidian, `$$x$$` inside a line of a heading, paragraph, or table cell is display math. The next `$$` closes it, even on a later line of the same paragraph, and the expression can contain single dollar signs or be blank. Normal view, the page outline, and HTML and PDF exports draw it as a formula, and word counts leave it out. As in Obsidian, `\$$x$$` reads as a dollar sign, inline math `x`, and another dollar sign; write `\$\$x\$\$` to keep all the dollar signs as text.
 
+In Normal view, scroll horizontally over a wide equation to see both ends. Click the equation to edit its LaTeX.
+
 ## Install required tools
 
 Some formats need tools installed separately. Open **Settings → Dependencies** to check availability, see which addons need each tool, choose an executable, or install a missing tool. **Manage dependencies** in a format's settings opens the same page.
