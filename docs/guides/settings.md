@@ -125,6 +125,8 @@ Open **Settings → Addon Manager → Obsidian community** and choose **Plugins*
 
 Go to **Installed → Obsidian** to enable a plugin or preview and apply a theme. Installing a plugin leaves it disabled. A plugin you enable can read and change your notes. Some plugins need features Hibi does not support. Only grant full computer access to plugins you trust to run programs and access files outside your workspace.
 
+LaTeX Suite 1.14.7 can expand its built-in snippets in Normal and Source views without full computer access. In `$x$`, type `@a` after the `x` to get `$x\alpha$`. Hibi only loads snippet definitions that match the ones bundled with the plugin. Edited definitions in your settings may prevent snippets from loading.
+
 ### Signed addons
 
 **Signed by Hibi** means Hibi signed the package and its files have not changed since. An **Unsigned** package has no signature, so Hibi cannot confirm who made it. A package whose signature does not match its files cannot be installed.
